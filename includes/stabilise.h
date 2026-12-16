@@ -67,7 +67,7 @@ int stabilise3(UPATTERN &pat) {
 
     int generation = 0;
 
-    for (int j = 0; j < 4000; j++) {
+    for (int j = 0; j < 20000; j++) {
 
         pat.advance(0, 0, 30);
         generation += 30;
